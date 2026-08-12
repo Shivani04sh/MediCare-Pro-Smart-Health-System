@@ -165,7 +165,7 @@ medicare-pro/
 - [ ] Push notifications
 - [ ] Mobile responsive improvements
 
----
 
-**Built with ❤️ for MediCare Pro**
+
+
 
